@@ -1,0 +1,22 @@
+# Ignore sensitive PHP files containing secrets
+send_reminder.php
+config.php
+
+# Ignore environment variable files
+.env
+*.env
+
+# Ignore system files
+.DS_Store
+Thumbs.db
+
+# Ignore vendor folder (if using composer)
+vendor/
+
+# Ignore logs
+*.log
+logs/
+
+# Ignore backup files
+*.bak
+*.tmp
